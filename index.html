@@ -100,20 +100,27 @@ nav em{position:absolute;right:37px;top:7px;width:9px;height:9px;border-radius:5
 .pull .want{display:block;width:100%;height:64px;margin-bottom:11px;border-radius:9px;text-align:left;background:rgba(18,14,26,.9);box-shadow:inset 0 0 0 1.3px #6d5f52;position:relative;font-size:13px;color:#cfc2ae;padding:0 12px 0 58px;line-height:1.4}.pull .want canvas{position:absolute;left:12px;top:5px;width:36px;height:54px}.pull .want b{display:block;font:400 18px/1.25 var(--serif);color:#ffe9b0;padding-top:9px}
 .pull .want.no{padding-left:16px}.pull .want u{position:absolute;right:13px;top:22px;text-decoration:none;color:#e2b566}
 .pull .lnk{display:block;width:100%;padding:9px 0 0;text-align:center;font-size:13px;color:#b8ab98;text-decoration:underline}
-.pull .rv{position:absolute;left:0;right:0;text-align:center;text-shadow:0 2px 8px #000}.pull .rv b{display:block;font:400 38px/1.15 var(--serif)}.pull .rv span{display:block;margin-top:7px;font-size:15px;color:#e8dcc8}.pull .rv em{text-shadow:none;display:inline-block;margin-bottom:7px;padding:1px 13px;border-radius:14px;font:400 16px/25px var(--serif);font-style:normal;color:#17121c}
+.pull .rv{position:absolute;left:0;right:0;text-align:center;text-shadow:0 2px 8px #000}.pull .rv b{display:block;font:400 38px/1.15 var(--serif)}.pull .rv span{display:block;margin-top:7px;font-size:15px;color:#e8dcc8}.pull .rv .dv{color:#7df0a0;font-size:16px}.pull .rv em{text-shadow:none;display:inline-block;margin-bottom:7px;padding:1px 13px;border-radius:14px;font:400 16px/25px var(--serif);font-style:normal;color:#17121c}
 .pull .nxr{position:absolute;left:0;right:0;bottom:24px;text-align:center;font-size:14px;color:#cfc2ae}.pull .skip{position:absolute;right:14px;top:14px}
 .grid{overflow:hidden}.grid button,.grid div.c{float:left;width:20%;padding:0 3px 10px;text-align:center;position:relative}.grid canvas{display:block;width:100%;border-radius:7px}.grid span{display:block;height:32px;margin-top:4px;font-size:11.5px;line-height:1.3;color:#d8ccba;overflow:hidden}
 .grid .nw{position:absolute;left:3px;top:0;padding:0 6px;border-radius:7px 0 7px 0;font-size:11px;line-height:17px;background:#d9472c;color:#fff}
+/* 전투력: 오르면 초록 ▲, 내리면 빨강 ▼ */
+.dv{font-style:normal;font-weight:700}.dv.up{color:#7df0a0}.dv.dn{color:#ff8f7d}.dv.eq{color:#b8ab98}
+.grid .mk{position:absolute;right:1px;top:0;width:19px;height:19px;border-radius:50%;background:#2c9a55;color:#fff;font-size:10px;line-height:18px;font-style:normal;text-align:center;box-shadow:0 0 0 1.5px #0e0b14}
 /* 검 화면 */
 .list .sc{position:absolute;left:0;right:0;top:0;bottom:62px;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;background:rgba(10,9,15,.72);padding:14px 12px 24px}
 .list h2{font:400 25px/34px var(--serif)}.list .tabs{float:right}.list .tabs button{height:32px;padding:0 11px;margin-left:4px;border-radius:7px;font-size:13px;color:#a89c8c;box-shadow:inset 0 0 0 1.2px #463c4a}.list .tabs .on{color:#ffe2a4;box-shadow:inset 0 0 0 1.4px #d6ab62}
 .list .five{margin:9px -3px 0;overflow:hidden;padding:3px 0}.list .bon{min-height:40px;margin:2px 0 4px;font-size:13px;line-height:1.55;color:#d8ccba}.list .bon b{font-weight:700;color:#ffe2a4}
+.list .pw{overflow:hidden;margin:3px 0 5px;font-size:14px;line-height:40px;color:#d8ccba}.list .pw b{margin-left:4px;font:400 27px/40px var(--serif);color:#ffe2a4;vertical-align:-2px}.list .pw .btn2{float:right;width:46%;height:40px;line-height:38px;font-size:16px}
 .list .fam{margin:19px 0 7px;font-size:13px;line-height:1.4;color:#b8ab98}.list .fam b{font:400 20px/1.2 var(--serif);margin-right:7px}.list .six .c,.list .six button{width:16.66%;padding:0 2.5px 6px}
 .empty{height:100px;border-radius:7px;box-shadow:inset 0 0 0 1.4px #4a404e;color:#7f7480;font-size:26px;line-height:96px;text-align:center}
 .info .sh{position:absolute;left:0;right:0;bottom:0;padding:16px 20px 18px;border-radius:18px 18px 0 0;background:rgba(14,11,20,.95);box-shadow:0 -1px 0 #5b4f63}.info h2{font:400 29px/1.2 var(--serif)}.info h2 em{font-style:normal;font-size:16px;margin-left:8px}.info .tg{margin:3px 0 9px;font-size:13.5px;color:#c6b9a5}
 .info .str{position:relative;margin:0 0 8px;line-height:20px}.info .str b{margin-left:9px;font-weight:700;font-size:14px;vertical-align:top}.info .str p{margin:2px 0 0;font-size:12.8px;line-height:1.4;color:#a99c88}.stars{display:inline-block;vertical-align:top;margin-left:-1px}.stars.on{-webkit-filter:drop-shadow(0 0 3px rgba(255,186,92,.5));filter:drop-shadow(0 0 3px rgba(255,186,92,.5))}.stars .st{animation:staron .32s ease-out both}@keyframes staron{from{opacity:0}55%{opacity:1}to{opacity:1}}.info .nb,.info .up{white-space:nowrap}
 .info dl{overflow:hidden;font-size:13.8px;line-height:1.5}.info dt{float:left;clear:left;width:62px;color:#a3967f;padding:3px 0}.info dd{margin-left:66px;padding:3px 0;color:#eadfcd}.info dd b{font-weight:400;color:#ffe2a4}
 .info .bt{overflow:hidden;margin-top:13px;padding:2px}.info .bt button{float:left;width:49%}.info .bt button+button{margin-left:2%}.info .bt .btn{height:48px;line-height:46px;font-size:19px}.info .bt .btn2{height:48px;line-height:46px}
+.info .pwr{position:absolute;right:20px;top:18px;text-align:right;font-size:12.5px;line-height:1.2;color:#b8ab98}.info .pwr b{display:block;font:400 31px/1.05 var(--serif);color:#ffe2a4}
+.info .cmp{overflow:hidden;white-space:normal;margin:9px 0 0;padding:7px 12px 8px;border-radius:9px;background:rgba(255,255,255,.045);box-shadow:inset 0 0 0 1.2px #4a404e;font-size:14.4px;line-height:1.4;color:#eadfcd}.info .cmp .dv{float:right;margin-left:8px;font-size:20px;line-height:38px}.info .cmp small{display:block;font-size:12.6px;color:#b8ab98}.info .cmp.up{background:rgba(60,165,95,.14);box-shadow:inset 0 0 0 1.2px #3f9460}
+#pop .grid .dv{display:block;margin:5px 0 0;font-size:14px;line-height:1.2}#pop .grid .on canvas{box-shadow:0 0 0 2px #7df0a0}
 /* 결과 */
 .end .bx{position:absolute;left:20px;right:20px;top:50%;-webkit-transform:translateY(-50%);transform:translateY(-50%)}.end h2{text-align:center;font:400 26px/1.3 var(--serif);text-shadow:0 2px 8px #000}.end .rd{text-align:center;font:400 78px/1 var(--serif);color:#ffe9b8;text-shadow:0 0 34px rgba(255,150,60,.8),0 4px 12px #000}.end .rd small{font-size:26px;margin-left:5px}
 .end .rc{text-align:center;margin:7px 0 14px;font-size:14.5px;color:#d8ccba}.end .rc b{color:#ffcf6a;font-weight:700}.end .pn{padding:13px 15px;border-radius:12px;background:rgba(16,13,23,.92);box-shadow:inset 0 0 0 1.3px #5b4f63;margin-bottom:11px}
@@ -145,23 +152,25 @@ var PIC={"검-가시 세검":["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAA
 /* 검의 주인 시험판. 자료: 이름과 설명. 숫자는 2-싸움.js, 검 목록(DATA)은 계산/검목록.json 에서 가져옴 */
 var FAM={
 fire:{n:'불',c:'#ff7a35',hi:'#ffe0a0',lo:'#b3240c',hit:'맞은 적이 3초 동안 타요',b2:'타는 피해 +50%',b3:'불 검에 쓰러진 적이 터져요',ult:'불의 벽',ud:'적이 가장 많은 곳을 5초 동안 태워요'},
-ice:{n:'얼음',c:'#79d3ee',hi:'#eafcff',lo:'#1d5f86',hit:'맞은 적이 2초 동안 느려져요',b2:'느려진 적에게 피해 +15%',b3:'느려진 채 세 번 맞으면 얼어요',ult:'겨울바람',ud:'모든 적이 2초 얼어요'},
+ice:{n:'얼음',c:'#79d3ee',hi:'#eafcff',lo:'#1d5f86',hit:'맞은 적이 2초 동안 느려져요',b2:'느려진 적에게 피해 +20%',b3:'느려진 채 세 번 맞으면 얼어요',ult:'겨울바람',ud:'모든 적이 2초 얼어요'},
 bolt:{n:'벼락',c:'#ffd84f',hi:'#fff8dc',lo:'#b06a10',hit:'가까운 적 하나에게 튀어요',b2:'한 번 더 튀어요',b3:'튈 때 피해가 덜 줄어요',ult:'벼락 떨어뜨리기',ud:'적 5명에게 피해 ×5'},
-rock:{n:'땅',c:'#d0935a',hi:'#ffe6bf',lo:'#5a3a22',hit:'맞은 적이 잠깐 멈춰요',b2:'더 오래 멈춰요',b3:'멈춘 적이 피해를 60% 더 받아요',ult:'땅 울리기',ud:'적이 많은 곳에 피해 ×5, 1.5초 멈춤'},
+rock:{n:'땅',c:'#d0935a',hi:'#ffe6bf',lo:'#5a3a22',hit:'맞은 적이 잠깐 멈춰요',b2:'더 오래 멈춰요',b3:'멈춘 적이 피해를 90% 더 받아요',ult:'땅 울리기',ud:'적이 많은 곳에 피해 ×5, 1.5초 멈춤'},
 wind:{n:'바람',c:'#45d9b4',hi:'#eafff8',lo:'#137a66',hit:'맞은 적이 뒤로 밀려나요',b2:'바람 검이 15% 빨라져요',b3:'밀려난 적이 부딪치면 다쳐요',ult:'큰바람',ud:'모든 적을 3칸 밀어내요'},
-venom:{n:'독',c:'#9bdc3c',hi:'#f0ffc4',lo:'#3d6b14',hit:'독이 5번까지 쌓여요',b2:'독이 10번까지 쌓여요',b3:'독에 걸린 적이 쓰러지면 옮아요',ult:'독안개',ud:'적이 많은 곳에 독을 5번 쌓아요'},
+venom:{n:'독',c:'#9bdc3c',hi:'#f0ffc4',lo:'#3d6b14',hit:'독이 5번까지 쌓여요',b2:'독이 8번까지 쌓여요',b3:'독에 걸린 적이 쓰러지면 옮아요',ult:'독안개',ud:'적이 많은 곳에 독을 5번 쌓아요'},
 light:{n:'빛',c:'#fff0b0',hi:'#ffffff',lo:'#c79436',hit:'방패병과 보스에게 피해 +30%',b2:'다섯 자루 모두 필살기가 빨리 차요',b3:'라운드마다 성문 +2',ult:'빛기둥',ud:'가장 튼튼한 적에게 피해 ×12'},
 star:{n:'별',c:'#7fa2ff',hi:'#eef3ff',lo:'#2c3f9c',hit:'다섯 번째 공격마다 별똥별이 떨어져요',b2:'별똥별 피해 +50%',b3:'세 번째 공격마다 떨어져요',ult:'별비',ud:'별똥별 12개가 떨어져요'},
-dark:{n:'그림자',c:'#b18cff',hi:'#efe4ff',lo:'#43207e',hit:'체력이 절반 아래인 적에게 피해 +40%',b2:'약해진 적에게 피해 +25%',b3:'쓰러진 적이 우리 편이 돼요',ult:'그림자 부르기',ud:'우리 편 그림자 3명이 일어나요'},
-steel:{n:'강철',c:'#b9c5d6',hi:'#ffffff',lo:'#4d5a6c',hit:'강화 한 단계에 26%씩 세져요',b2:'강철 검의 성공률 +5%',b3:'라운드마다 망치 1번 더',ult:'쇠 울림',ud:'6초 동안 다섯 자루 모두 피해 +30%'}
+dark:{n:'그림자',c:'#b18cff',hi:'#efe4ff',lo:'#43207e',hit:'체력이 절반 아래인 적에게 피해 +40%',b2:'약해진 적에게 피해 +40% 더',b3:'쓰러진 적이 우리 편이 돼요',ult:'그림자 부르기',ud:'우리 편 그림자 3명이 일어나요'},
+steel:{n:'강철',c:'#b9c5d6',hi:'#ffffff',lo:'#4d5a6c',hit:'강화 한 단계에 26%씩 세져요',b2:'강철 검의 성공률 +5%',b3:'두 라운드마다 망치 1번 더',ult:'쇠 울림',ud:'6초 동안 다섯 자루 모두 피해 +30%'}
 };
 var SHAPE={
 직검:'가장 앞의 적 하나를 쳐요',단검:'가장 앞의 적 하나를 아주 빠르게 쳐요',물결검:'가장 앞의 적과 그 뒤를 한 줄로 쳐요',세검:'적이 가장 많은 줄을 끝까지 꿰뚫어요',도:'가장 앞의 적과 양옆을 휩쓸어요',
 대검:'적이 가장 많이 모인 곳을 내리쳐요',쌍검:'앞의 적 둘을 함께 쳐요',참마도:'가장 튼튼한 적을 크게 베고, 남은 힘은 옆의 적에게 이어져요',비검:'앞의 적 셋을 차례로 돌아요'};
+/* 보통 공격 한 번에 몇 마리쯤 맞는지 (싸움에서 센 평균: 6, 15, 25, 35라운드). 설명에 이미 수가 적힌 모양은 뺌 */
+var HITS={물결검:3,세검:6,도:2,대검:5,fire:5,ice:14,rock:6,wind:4,light:5};
 var LEGD={
-fire:['적이 가장 많은 줄에 불기둥이 솟아요','해넘이','판 전체를 6초 동안 태워요'],ice:['맵 전체에 눈이 내려 모든 적을 쳐요','긴 겨울','모든 적이 3초 얼고 피해 ×5'],
+fire:['적이 가장 많은 줄에 불기둥이 솟아요','해넘이','판 전체를 6초 동안 태워요'],ice:['맵 전체에 눈이 내려 모든 적을 쳐요','긴 겨울','모든 적이 2초 얼고 피해 ×5'],
 bolt:['가장 앞의 적을 치고 네 번 튀어요','하늘 가르기','모든 적에게 피해 ×8'],rock:['앞에 있는 적을 가로 끝까지 내리쳐요','산 무너뜨리기','모든 적에게 피해 ×6, 2.5초 멈춤'],
-wind:['칼바람이 줄을 차례로 훑어요','구름 걷기','모든 적을 5칸 밀어내요'],venom:['앞의 적 둘을 치고 독 웅덩이를 남겨요','만 가지 독','모든 적의 독을 한꺼번에 터뜨려요'],
+wind:['칼바람이 줄을 차례로 훑어요','구름 걷기','모든 적을 3칸 밀어내고 피해 ×3'],venom:['앞의 적 둘을 치고 독 웅덩이를 남겨요','만 가지 독','모든 적의 독을 한꺼번에 터뜨려요'],
 light:['가장 앞의 적에서 십자로 빛이 뻗어요','첫 아침','모든 적에게 피해 ×5, 성문 +3'],star:['칠 때마다 별똥별이 함께 떨어져요','은하수','별똥별 40개가 쏟아져요'],
 dark:['쓰러뜨린 적이 모두 우리 편이 돼요','왕의 귀환','그림자 기사 5명이 일어나요'],steel:['강화할수록 칼날이 늘어 여럿을 쳐요','천 번째 망치','가장 튼튼한 적에게 아주 큰 피해']};
 /* 전설이 아닌 50자루의 필살기: 모양이 움직임을, 계열이 남기는 것을 정함. 그래서 모두 다름 */
@@ -184,19 +193,25 @@ function cardInfo(k){if(CARDS[k])return {n:CARDS[k][0],d:CARDS[k][1],c:'#e2b566'
 
 /* ===== 2-싸움.js ===== */
 /* 싸움 규칙. 그림은 모름: 보여 줄 일은 모두 fx 로 알림. 싸움 숫자의 기준은 이 파일 (계산/싸움.js 는 옛 숫자).
-   고친 뒤에는 시험/균형.sh, 시험/표.sh 로 다시 재고 규칙.md 도 고칠 것.
-   boom 불 셋의 터지는 피해, burn2 불 둘의 타는 피해, sea 해넘이가 1초에 주는 피해,
+   고친 뒤에는 시험/전투력.js(검끼리 세기)와 시험/표.sh 로 다시 재고 규칙.md 도 고칠 것.
+   sea 해넘이가 1초에 주는 피해,
+   s2, s3 같은 계열 두 자루, 세 자루 보너스의 크기 (1-자료.js 의 b2, b3 글자와 같아야 함: 바꾸면 시험/전투력.js 짝 으로 열 계열이 비슷한지 볼 것),
    P 다음 단계로 올라갈 확률(+0에서부터), 그 뒤로는 pEnd. +13부터 더 낮춤: 30%로 두면 한 자루에 몰아 쳐서 판이 안 끝남.
+   slow 느려진 적의 빠르기, push 바람 검에 맞을 때 밀려나는 칸, cloud 구름 걷기에 밀려나는 칸,
+   fit 검마다 피해에 곱하는 수: 같은 등급이면 비슷하게 세도록 시험/전투력.js 로 맞춘 것. aw 전설이 깨어나면 달라지는 것 (a ★5, b ★10, c ★15, up 깨어난 횟수마다 피해에 곱하는 수, iceT 언 적이 더 다치는 시간),
    us, uf 전설이 아닌 검의 필살기 피해에 곱하는 수(모양, 계열), ub 계열이 남기는 것의 크기(pw의 몇 배),
    uk 필살기가 한 번 칠 때의 크기와 횟수(쌍검은 셋째가 마지막에 터지는 크기), lk 전설 필살기의 배수. 싸움과 검 정보 창이 같은 숫자를 씀 */
-var C={up:1.25,steelUp:1.26,star:.04,star5:.1,budget:[10,12.5,15.5,20],five:1.12,gate:20,hammer:3,hamStep:10,bossHam:5,safe:3,rev:3,charge:25,boom:1.5,burn2:1.5,sea:2,
- autoGap:2,hp0:2.4,hpGrow:.28,hpPow:1.1,wall:20,late:1.07,late3:1.03,late4:1.03,P:[100,95,90,80,70,60,50,40,30,30,30,30,20,20,20,10,10,10],pEnd:5,iceUlt:3,
- aw:{a:{fire:6,ice:1.2,bolt:.03,rock:6,wind:3,venom:4,light:10,star:4,dark:1,steel:.5},b:{ice:3,rock:2.5,wind:.5,venom:3,star:2,dark:1,steel:2},c:1.4},
+var C={up:1.25,steelUp:1.26,star:.04,star5:.1,budget:[10,12.5,15.5,20],five:1.12,gate:20,hammer:3,hamStep:10,bossHam:5,safe:3,rev:3,charge:25,sea:2,
+ s2:{fire:1.5,ice:1.2,bolt:1,rock:.3,wind:1.15,venom:8,light:1.2,star:1.5,dark:.4,steel:5},s3:{fire:1.2,ice:1,bolt:.65,rock:1.9,wind:1.3,venom:2,light:2,star:3,dark:2,steel:2},
+ autoGap:2,slow:.8,push:.17,hp0:3.1,hpGrow:.28,hpPow:1.1,wall:17,late:1.0514,late3:1.0482,late4:1.03,P:[100,95,90,80,70,60,50,40,30,30,30,30,20,20,20,10,10,10],pEnd:5,iceUlt:2,cloud:3,
+ aw:{a:{fire:3,ice:1.3,bolt:.05,rock:10,wind:5,venom:2,light:16,star:5,dark:.5,steel:.12},b:{ice:3,rock:3,wind:.5,venom:3,star:2,dark:1,steel:2},c:1.4,iceT:5,
+  up:{fire:[1,1.015,0.936,0.929],ice:[1,1.193,1.265,1.416],bolt:[1,1.007,0.929,0.881],rock:[1,0.98,0.905,0.922],wind:[1,0.989,1.055,1.121],venom:[1,0.917,0.863,0.889],light:[1,0.98,1.006,1.1],star:[1,0.985,0.945,0.947],dark:[1,0.988,1.001,1.077],steel:[1,0.979,0.912,0.968]}},
  us:{직검:.56,단검:1.13,물결검:.47,세검:.34,도:.28,대검:.38,쌍검:1.22,참마도:1.65,비검:1.15},uf:{fire:1,ice:.9,bolt:.85,rock:.9,wind:1,venom:.9,light:1.1,star:.85,dark:.8,steel:1},ub:{fire:.6,venom:.09,bolt:.35,star:2.4,dark:9},
- uk:{직검:[7,1],단검:[1.6,14],물결검:[4.5,1],세검:[4.5,1],도:[2.2,3],대검:[6,1],쌍검:[1.6,1,3.4],참마도:[24,1],비검:[2,12]},lk:{ice:5,bolt:8,rock:6,light:5,star:1,stars:40,dark:12,venom:2,steel:20,steelLv:4},
+ uk:{직검:[7,1],단검:[1.6,14],물결검:[4.5,1],세검:[4.5,1],도:[2.2,3],대검:[6,1],쌍검:[1.6,1,3.4],참마도:[24,1],비검:[2,12]},lk:{ice:5,bolt:8,rock:6,light:5,star:1,stars:40,dark:12,venom:2,wind:3,steel:20,steelLv:4},
  fam:{fire:1.153,ice:0.806,bolt:0.94,rock:0.909,wind:0.82,venom:1.176,light:1.121,star:1.003,dark:1.098,steel:1.217},
  shape:{직검:1.574,단검:1.358,물결검:.74,세검:.685,도:1.028,대검:.584,쌍검:.964,참마도:2.233,비검:1.385},
- leg:{fire:.966,ice:.345,bolt:2.388,rock:.415,wind:1.37,venom:.912,light:.765,star:2.291,dark:1.238,steel:.752}};
+ leg:{fire:.966,ice:.345,bolt:2.388,rock:.415,wind:1.37,venom:.912,light:.765,star:2.291,dark:1.238,steel:.752},
+ fit:{"불씨검":1.089,"홍염도":1.083,"불꽃검":1.584,"잿불 단검":1.273,"용암 대검":1.792,"해를 삼킨 검":0.883,"서리검":1.424,"고드름 세검":0.549,"눈보라 쌍검":1.783,"얼음꽃 비검":1.384,"빙하 대검":2.25,"겨울을 부르는 검":1.55,"벼락검":1.21,"천둥 단검":1.429,"뇌명도":1.361,"번개 세검":1.672,"쌍뢰검":1.529,"하늘을 가른 검":1.007,"바위검":1.133,"모래 물결검":1.419,"황토도":1.011,"태산대검":2.211,"지진 참마도":2.349,"산을 벤 검":1.15,"바람검":0.957,"제비 비검":0.997,"돌풍도":0.366,"회오리 쌍검":1.385,"태풍 참마도":2.764,"구름을 걷는 검":0.97,"독니 단검":1.325,"독사검":1.716,"가시 세검":1.381,"늪 대검":1.89,"맹독 쌍검":1.62,"천 가지 독의 검":2.15,"새벽검":1.143,"등불 비검":1.206,"서광 세검":1.757,"노을도":1.396,"여명 대검":2.342,"첫 빛의 검":1.212,"별조각 세검":2.099,"초승달도":1.593,"별똥 비검":1.299,"유성 단검":1.328,"은하 쌍검":1.558,"밤하늘을 담은 검":0.975,"까마귀도":1.07,"그늘 단검":0.952,"망자의 검":1.471,"밤안개 비검":0.904,"달 없는 밤":1.051,"이름 없는 왕의 검":1.225,"무쇠검":0.702,"강철 대검":1.412,"은빛 세검":1.153,"백련 쌍검":1.032,"만근 참마도":1.066,"천 번 두드린 검":1.7}};
 /* [1초에, 맞는 수 어림] */
 var SHN={직검:[1.2,1],단검:[3,1],물결검:[1,1.7],세검:[.7,2.2],도:[.7,2],대검:[.4,2.6],쌍검:[1.5,2],참마도:[.3,1],비검:[.6,3]};
 var LEGN={fire:[1,2.5],ice:[.4,6],bolt:[1,3],rock:[.4,3],wind:[1.2,2],venom:[1,2],light:[.8,3],star:[.6,2],dark:[1.2,1],steel:[.5,4]};
@@ -208,9 +223,9 @@ function bossOf(n){return n%10?null:BL[(n/10-1)%4].map(function(b){return[b[0],b
 function hpMul(n){return C.hp0*Math.pow(1+C.hpGrow*(n-1),C.hpPow)*Math.pow(C.late,Math.max(0,n-C.wall))*Math.pow(C.late3,Math.max(0,n-40))*Math.pow(C.late4,Math.max(0,n-60))}
 function countOf(n){return Math.min(40,10+n)}
 function gapOf(n){return Math.max(.35,.5-.005*n)}
-function chance(s,B2){return Math.min(100,(s.lv<C.P.length?C.P[s.lv]:C.pEnd)+(s.f==='steel'&&B2>=2?5:0))}
+function chance(s,B2){return Math.min(100,(s.lv<C.P.length?C.P[s.lv]:C.pEnd)+(s.f==='steel'&&B2>=2?C.s2.steel:0))}
 function shuffle(a,R){for(var i=a.length-1;i>0;i--){var j=Math.floor(R()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
-function mkSword(n,st){var w=SW[n],q=w.sh==='전설'?LEGN[w.f]:SHN[w.sh];return{n:n,f:w.f,sh:w.sh,g:w.g,st:st||0,aw:w.g===3?Math.min(3,Math.floor((st||0)/5)):0,lv:0,hi:0,b:C.budget[w.g]*C.fam[w.f]*(w.sh==='전설'?C.leg[w.f]:C.shape[w.sh])/(q[0]*(1+.4*(q[1]-1))),rate:q[0],cd:0,ch:0,k:0,tot:0,fast:0}}
+function mkSword(n,st){var w=SW[n],q=w.sh==='전설'?LEGN[w.f]:SHN[w.sh];return{n:n,f:w.f,sh:w.sh,g:w.g,st:st||0,aw:w.g===3?Math.min(3,Math.floor((st||0)/5)):0,lv:0,hi:0,b:C.budget[w.g]*C.fam[w.f]*(w.sh==='전설'?C.leg[w.f]:C.shape[w.sh])/(q[0]*(1+.4*(q[1]-1)))*(C.fit[n]||1)*(w.g===3?C.aw.up[w.f][Math.min(3,Math.floor((st||0)/5))]:1),rate:q[0],cd:0,ch:0,k:0,tot:0,fast:0}}
 function mkRun(team,seed){return{seed:seed,round:1,gate:C.gate,ham:0,rev:C.rev,S:team.map(function(t){return mkSword(t[0],t[1])}),card:{dmg:1,spd:1,ch:1,fam:{},mark:{},patch:0,list:[]},kills:0,hits:0,top:0,time:0,soul:0}}
 function famCount(S){var c={};S.forEach(function(s){c[s.f]=(c[s.f]||0)+1});return c}
 function bonus(run,f){return(famCount(run.S)[f]||0)+(run.card.mark[f]||0)}
@@ -238,23 +253,23 @@ function Fight(run,plan,R,fx){
  function add(ty,l,g,hp,sp,p,fl,tw){var b=EN[ty],m=(hp||b[0])*hpm,e={id:++uid,t:ty,l:l,p:p||0,hp:m,m:m,v:sp||b[1],g:g,boss:!!hp,bt:0,bd:0,bs:null,slow:0,stun:0,ice:0,sc:0,wc:0,fz:0,ic:0,pn:0,pd:0,pt:0,ps:null,cc:0,br:0,pb:5,heal:2,ph:3,ab:0,fl:fl||0,tw:tw||0,age:0,hot:0};E.push(e);fx.spawn(e);return e}
  var over=0;
  function hurt(e,d,s,on,src){over=0;if(!e||e.hp<=0)return;var d0=d;
-  if(e.br>0)d*=C.aw.a.ice;if(e.slow>0&&B('ice')>=2)d*=1.15;if(e.stun>0&&B('rock')>=3)d*=1.6;
-  if(s){if(s.f==='light'&&(e.boss||e.t==='방패'))d*=1.3;if(s.f==='dark'&&e.hp<e.m*.5)d*=1.4+(B('dark')>=2?.25:0);if(me.buff>0)d*=1.3;s.tot+=Math.min(d,e.hp)}
+  if(e.br>0)d*=C.aw.a.ice;if(e.slow>0&&B('ice')>=2)d*=C.s2.ice;if(e.stun>0&&B('rock')>=3)d*=C.s3.rock;
+  if(s){if(s.f==='light'&&(e.boss||e.t==='방패'))d*=1.3;if(s.f==='dark'&&e.hp<e.m*.5)d*=1.4+(B('dark')>=2?C.s2.dark:0);if(me.buff>0)d*=1.3;s.tot+=Math.min(d,e.hp)}
   e.hp-=d;fx.hurt(e,d,s,src);
   if(e.hp<=0){var ov=d0*Math.min(1,-e.hp/d);run.kills++;me.kills++;fx.kill(e,s);
    if(e.t==='망령')[-1,1].forEach(function(k){var l=e.l+k;if(l>=0&&l<5)add('조각',l,1,0,0,e.p,0,k>0?1:0)});
-   if(s&&s.f==='fire'&&B('fire')>=3){fx.blow(e);E.slice().forEach(function(z){if(z.hp>0&&Math.abs(z.l-e.l)<=1&&Math.abs(z.p-e.p)<=1)hurt(z,dmg(s)*C.boom,null)})}
-   if(e.pn>0&&B('venom')>=3){var c=0;E.forEach(function(z){if(c<2&&z.hp>0&&Math.abs(z.l-e.l)<=1&&Math.abs(z.p-e.p)<=2){z.pn=Math.max(z.pn,Math.ceil(e.pn/2));z.pd=Math.max(z.pd,e.pd);z.pt=4;z.ps=e.ps;c++}})}
+   if(s&&s.f==='fire'&&B('fire')>=3){fx.blow(e);E.slice().forEach(function(z){if(z.hp>0&&Math.abs(z.l-e.l)<=1&&Math.abs(z.p-e.p)<=1)hurt(z,dmg(s)*C.s3.fire,null)})}
+   if(e.pn>0&&B('venom')>=3){var c=0;E.forEach(function(z){if(c<C.s3.venom&&z.hp>0&&Math.abs(z.l-e.l)<=1&&Math.abs(z.p-e.p)<=2){z.pn=Math.max(z.pn,Math.ceil(e.pn/2));z.pd=Math.max(z.pd,e.pd);z.pt=4;z.ps=e.ps;c++}})}
    if(s&&s.f==='venom'&&s.sh==='전설'){Z.push({k:'pool',l:e.l,p:e.p,t:4,s:s});fx.pool(e.l,e.p,4)}
-   if(s&&s.f==='dark'&&!e.boss){s.dk=(s.dk||0)+1;var L=s.sh==='전설',w2=s.aw>=2,lim=L?(w2?8:4):3;if((L||(B('dark')>=3&&s.dk%3===0))&&A.length<lim)ally(e.l,e.p,e.m*(w2?C.aw.b.dark:.5),e.t)}
+   if(s&&s.f==='dark'&&!e.boss){s.dk=(s.dk||0)+1;var L=s.sh==='전설',w2=s.aw>=2,lim=L?(w2?8:4):3;if((L||(B('dark')>=3&&s.dk%C.s3.dark===0))&&A.length<lim)ally(e.l,e.p,e.m*(w2?C.aw.b.dark:.5),e.t)}
    over=ov;return}
   if(!s||!on)return;
-  if(s.f==='fire'){var v=dmg(s)*.2*(B('fire')>=2?C.burn2:1);if(v>=e.bd||e.bt<=0){e.bd=v;e.bs=s}e.bt=3}
-  if(s.f==='ice'){e.slow=2;if(B('ice')>=3&&e.fz<=0&&++e.ic>=3){e.ic=0;stop(e,1,1);e.fz=5}}
-  if(s.f==='rock'&&e.sc<=0){stop(e,s.sh==='전설'?1:.4+(B('rock')>=2?.3:0));e.sc=2}
-  if(s.f==='wind'&&e.wc<=0){push(e,.25);e.wc=3;if(B('wind')>=3){for(var i=0;i<E.length;i++){var z=E[i];if(z!==e&&z.hp>0&&z.l===e.l&&z.p<e.p+.2&&z.p>e.p-1){fx.bump(e,z);hurt(z,dmg(s)*.8,null);hurt(e,dmg(s)*.8,null);break}}}}
-  if(s.f==='venom'){e.pn=Math.min(B('venom')>=2?10:5,e.pn+1);e.pd=Math.max(e.pd,dmg(s)*.08);e.pt=4;e.ps=s}
-  if(s.f==='bolt'){var c2=e,m=1,no=s.sh==='전설'?4:1+(B('bolt')>=2?1:0),seen=[e],from=e;while(no-->0){var y=null,bd=9;for(var j=0;j<E.length;j++){var x=E[j];if(x.hp>0&&seen.indexOf(x)<0&&Math.abs(x.l-c2.l)<=1){var q=Math.abs(x.p-c2.p);if(q<=2.5&&q<bd){bd=q;y=x}}}if(!y)break;m*=B('bolt')>=3?.65:.5;seen.push(y);fx.chain(from,y,s);hurt(y,dmg(s)*m,s,0,'chain');c2=from=y}}
+  if(s.f==='fire'){var v=dmg(s)*.2*(B('fire')>=2?C.s2.fire:1);if(v>=e.bd||e.bt<=0){e.bd=v;e.bs=s}e.bt=3}
+  if(s.f==='ice'){e.slow=2;if(B('ice')>=3&&e.fz<=0&&++e.ic>=3){e.ic=0;stop(e,C.s3.ice,1);e.fz=5}}
+  if(s.f==='rock'&&e.sc<=0){stop(e,s.sh==='전설'?1:.4+(B('rock')>=2?C.s2.rock:0));e.sc=2}
+  if(s.f==='wind'&&e.wc<=0){push(e,C.push);e.wc=3;if(B('wind')>=3){for(var i=0;i<E.length;i++){var z=E[i];if(z!==e&&z.hp>0&&z.l===e.l&&z.p<e.p+.2&&z.p>e.p-1){fx.bump(e,z);hurt(z,dmg(s)*C.s3.wind,null);hurt(e,dmg(s)*C.s3.wind,null);break}}}}
+  if(s.f==='venom'){e.pn=Math.min(B('venom')>=2?C.s2.venom:5,e.pn+1);e.pd=Math.max(e.pd,dmg(s)*.08);e.pt=4;e.ps=s}
+  if(s.f==='bolt'){var c2=e,m=1,no=s.sh==='전설'?4:1+(B('bolt')>=2?C.s2.bolt:0),seen=[e],from=e;while(no-->0){var y=null,bd=9;for(var j=0;j<E.length;j++){var x=E[j];if(x.hp>0&&seen.indexOf(x)<0&&Math.abs(x.l-c2.l)<=1){var q=Math.abs(x.p-c2.p);if(q<=2.5&&q<bd){bd=q;y=x}}}if(!y)break;m*=B('bolt')>=3?C.s3.bolt:.5;seen.push(y);fx.chain(from,y,s);hurt(y,dmg(s)*m,s,0,'chain');c2=from=y}}
  }
  function ally(l,p,hp,ty,ag){var a={l:l,p:p,hp:hp,m:hp,t:ty||'병사',age:0,ag:ag||0};A.push(a);fx.ally(a)}
  function dense(no){var c=[0,0,0,0,0],b=0,k;E.forEach(function(e){if(e.hp>0)c[e.l]+=1+e.p*.05});if(no>=0)c[no]=-1;for(k=1;k<5;k++)if(c[k]>c[b])b=k;return b}
@@ -271,7 +286,7 @@ function Fight(run,plan,R,fx){
   case'도':fx.sweep(s,f.l,f.p,.28);(function(l,p){later(.28,function(){alive().forEach(function(e){if(Math.abs(e.l-l)<=1&&e.p<=p+.6&&p-e.p<=1)later((e.l-l+1)*.04,function(){hurt(e,D(),s,1)})})})})(f.l,f.p);break;
   case'대검':var b=f,bn=0;al.forEach(function(z){var n=0;al.forEach(function(x){if(Math.abs(x.l-z.l)<=1&&Math.abs(x.p-z.p)<=1)n+=1+x.p*.03});if(n>bn){bn=n;b=z}});fx.drop(s,b,.46);later(.46,function(){var l=b.l,p=b.p;alive().forEach(function(e){if(Math.abs(e.l-l)<=1&&Math.abs(e.p-p)<=1)hurt(e,D(),s,1,'big')})});break;
   case'전설':legend(s,f,al,D)}
-  if(s.f==='star'){var ev=s.sh==='전설'?1:B('star')>=3?3:5;if(s.k%ev===0)for(var i0=0;i0<(s.aw>=2?C.aw.b.star:1);i0++)later(.2+i0*.09,function(){var e=front();if(!e)return;fx.meteor(s,e,.3);land(e,.3,function(e){hurt(e,D()*(s.sh==='전설'?1:2)*(B('star')>=2?1.5:1),s,0,'big')})})}
+  if(s.f==='star'){var ev=s.sh==='전설'?1:B('star')>=3?C.s3.star:5;if(s.k%ev===0)for(var i0=0;i0<(s.aw>=2?C.aw.b.star:1);i0++)later(.2+i0*.09,function(){var e=front();if(!e)return;fx.meteor(s,e,.3);land(e,.3,function(e){hurt(e,D()*(s.sh==='전설'?1:2)*(B('star')>=2?C.s2.star:1),s,0,'big')})})}
   return true}
  /* 참마도와 벼락 전설: 쓰러뜨리고 남은 힘이 가까운 적에게 이어짐 */
  function carry(e,d,s,n,fn){if(fn)fn(e);hurt(e,d,s,1,n?'cut':fn?'ult':'big');var o=over,z=null,bd=9;if(o<dmg(s)*.03||n>8)return;alive().forEach(function(x){var q=Math.abs(x.l-e.l)*1.2+Math.abs(x.p-e.p);if(q<bd){bd=q;z=x}});if(z&&bd<4.5){fx.carry(s,e,z);later(.06,function(){if(z.hp>0)carry(z,o,s,n+1,fn)})}}
@@ -290,10 +305,10 @@ function Fight(run,plan,R,fx){
  function legUlt(s){var w1=s.aw>=1,aa=C.aw.a,lk=C.lk,D=function(k){return dmg(s)*k},j;function each(fn){alive().forEach(fn)}
   switch(s.f){
   case'fire':later(.45,function(){Z.push({k:'burn',l:-1,t:6,s:s,d:dmg(s)*C.sea,boom:w1?dmg(s)*aa.fire:0})});break;
-  case'ice':later(.5,function(){each(function(e){var v=stop(e,C.iceUlt,1);hurt(e,D(lk.ice),s,1,'ult');if(w1)e.br=v})});break;
+  case'ice':later(.5,function(){each(function(e){stop(e,C.iceUlt,1);hurt(e,D(lk.ice),s,1,'ult');if(w1)e.br=C.aw.iceT})});break;
   case'bolt':var back=0;alive().forEach(function(e,i){later(.42+Math.min(.85,i*.06),function(){if(e.hp<=0)return;fx.strike(s,e,1);var k0=run.kills;hurt(e,D(lk.bolt),s,0,'big');if(w1&&run.kills>k0){var v=Math.min(.5-back,(run.kills-k0)*aa.bolt);back+=v;s.ch=Math.min(1,s.ch+v)}})});break;
   case'rock':later(.54,function(){each(function(e){hurt(e,D(lk.rock),s,1,'ult');if(e.hp>0){e.cc=0;stop(e,2.5)}});if(w1)s.fast=aa.rock});break;
-  case'wind':later(.52,function(){each(function(e){push(e,6);if(w1)hurt(e,D(aa.wind),s,0,'ult')})});break;
+  case'wind':later(.52,function(){each(function(e){push(e,C.cloud);hurt(e,D(lk.wind+(w1?aa.wind:0)),s,0,'ult')})});break;
   case'venom':later(.7,function(){each(function(e){if(w1){Z.push({k:'pool',l:e.l,p:e.p,t:aa.venom,s:s});fx.pool(e.l,e.p,aa.venom)}if(e.pn>0)hurt(e,e.pn*e.pd*e.pt*lk.venom,s,0,'ult');else for(var i=0;i<5;i++)hurt(e,0,s,1)})});break;
   case'light':later(.55,function(){each(function(e){hurt(e,D(lk.light),s,1,'ult')});if(s.hl!==run.round){s.hl=run.round;run.gate=Math.min(C.gate,run.gate+3);fx.heal(3)}if(w1)alive().sort(function(a,b){return b.hp-a.hp}).slice(0,5).forEach(function(e,i){later(.35+i*.12,function(){if(e.hp>0){fx.pillar(s,e,.1);later(.1,function(){hurt(e,D(aa.light),s,1,'big')})}})})});break;
   case'star':var nm=lk.stars,one=function(d){later(d,function(){var a=alive();if(!a.length)return;var e=pick(a);fx.meteor(s,e,.26,1);land(e,.26,function(e){var k0=run.kills;hurt(e,D(lk.star),s,0);if(w1&&nm<120)for(var q=(run.kills-k0)*aa.star;q>0;q--){nm++;one(.1+q*.08)}})})};for(j=0;j<lk.stars;j++)one(.46+j*.05);break;
@@ -303,14 +318,14 @@ function Fight(run,plan,R,fx){
  function pw(s,lv){var q=SHN[s.sh];return dmg(s,lv)*q[0]*(1+.4*(q[1]-1))}
  function upw(s,lv){return pw(s,lv)*C.us[s.sh]*C.uf[s.f]}
  /* dt 동안 나아가는 만큼: chg 필살기 힘, spd 다음 공격까지 */
- function chg(s,dt){return dt/C.charge*card.ch*(B('light')>=2?1.2:1)*(s.aw>=3?C.aw.c:1)}
- function spd(s,dt){return dt*card.spd*(s.f==='wind'&&B('wind')>=2?1.15:1)}
+ function chg(s,dt){return dt/C.charge*card.ch*(B('light')>=2?C.s2.light:1)*(s.aw>=3?C.aw.c:1)}
+ function spd(s,dt){return dt*card.spd*(s.f==='wind'&&B('wind')>=2?C.s2.wind:1)}
  /* 검 정보 창에 보여 줄 숫자. lv단계일 때 d 한 번 피해, n 한꺼번에 치는 칼날(강철 전설), r 1초에 치는 횟수,
     u 필살기 피해, c 치는 횟수, u2 마지막에 터지는 피해, k 숫자의 뜻(sec 1초에, max 많으면, ally 우리 편 한 명의 힘).
     강철의 필살기는 쓰는 순간부터 피해 +30%라 자기 필살기도 그만큼 세짐 */
  me.look=function(s,lv){var d=dmg(s,lv),L=s.sh==='전설',k=C.uk[s.sh],l=C.lk,o={d:d,n:L&&s.f==='steel'?1+lv*(s.aw>=2?C.aw.b.steel:1):0,r:s.rate*spd(s,1),u:0,c:1,u2:0,k:''},U;
   if(!L){U=upw(s,lv)*(s.f==='steel'?1.3:1);o.u=U*k[0];o.c=k[1];o.u2=k[2]?U*k[2]:0;return o}
-  switch(s.f){case'fire':o.u=d*C.sea;o.k='sec';break;case'star':o.u=d*l.star;o.c=l.stars;break;case'wind':o.u=s.aw>=1?d*C.aw.a.wind:0;break;case'venom':o.u=d*.08*(B('venom')>=2?10:5)*4*l.venom;o.k='max';break;case'dark':o.u=d*l.dark;o.c=5;o.k='ally';break;case'steel':o.u=d*(l.steel+lv*l.steelLv);break;default:o.u=d*l[s.f]}return o};
+  switch(s.f){case'fire':o.u=d*C.sea;o.k='sec';break;case'star':o.u=d*l.star;o.c=l.stars;break;case'wind':o.u=d*(l.wind+(s.aw>=1?C.aw.a.wind:0));break;case'venom':o.u=d*.08*(B('venom')>=2?C.s2.venom:5)*4*l.venom;o.k='max';break;case'dark':o.u=d*l.dark;o.c=5;o.k='ally';break;case'steel':o.u=d*(l.steel+lv*l.steelLv);break;default:o.u=d*l[s.f]}return o};
  me.chg=chg;
  function near(l,p,dl,dp){return alive().filter(function(e){return Math.abs(e.l-l)<=dl&&Math.abs(e.p-p)<=dp})}
  function crowd(r){var al=alive(),b=null,bn=0;al.forEach(function(z){var n=0;al.forEach(function(x){if(Math.abs(x.l-z.l)<=1&&Math.abs(x.p-z.p)<=r)n+=1+x.p*.03+(x.boss?4:0)});if(n>bn){bn=n;b=z}});return b}
@@ -321,7 +336,7 @@ function Fight(run,plan,R,fx){
    case'ice':e.slow=2;stop(e,2,1);break;
    case'rock':e.cc=0;stop(e,1.5);break;
    case'wind':push(e,3);break;
-   case'venom':e.pn=Math.min(B('venom')>=2?10:5,e.pn+5);e.pd=Math.max(e.pd,P0*C.ub.venom);e.pt=4;e.ps=s}}
+   case'venom':e.pn=Math.min(B('venom')>=2?C.s2.venom:5,e.pn+5);e.pd=Math.max(e.pd,P0*C.ub.venom);e.pt=4;e.ps=s}}
   function hit(e,k){if(!e||e.hp<=0)return;leave(e);k*=U;hurt(e,k*(s.f==='light'&&(e.boss||e.t==='방패')?2:1),s,0,'ult');
    if(s.f==='bolt')near(e.l,e.p,1,2.5).filter(function(x){return x!==e}).sort(function(a,b){return Math.abs(a.p-e.p)-Math.abs(b.p-e.p)}).slice(0,2).forEach(function(x){fx.chain(e,x,s);hurt(x,k*C.ub.bolt,s,0,'chain')})}
   switch(s.sh){
@@ -359,7 +374,7 @@ function Fight(run,plan,R,fx){
    if(e.t==='술사'){e.heal-=dt;if(e.heal<=0){e.heal=2;fx.mage(e);for(j=0;j<E.length;j++){z=E[j];if(z.hp>0&&Math.abs(z.l-e.l)<=1&&Math.abs(z.p-e.p)<=1)z.hp=Math.min(z.m,z.hp+z.m*.05)}}}
    if(e.t==='무덤지기'){e.ab+=dt;if(e.ab>8){e.ab=0;me.sleeper=pick(S);me.sleep=3;fx.sleep(e,me.sleeper)}}
    if(e.t==='왕'&&e.ph>0&&e.hp<e.m*e.ph/4){e.ph--;var l0=e.l;e.l=Math.max(0,Math.min(4,e.l+(e.l===0?1:e.l===4?-1:R()<.5?1:-1)));fx.shift(e,l0)}
-   if(e.stun>0)e.stun-=dt;else e.p+=e.v*dt*(e.slow>0?.7:1);
+   if(e.stun>0)e.stun-=dt;else e.p+=e.v*dt*(e.slow>0?C.slow:1);
    if(e.slow>0)e.slow-=dt;else e.ic=0;
    if(e.p>=10){var g=e.g;if(e.fl){if(flock[e.fl])g=0;flock[e.fl]=1}run.gate-=g;e.hp=-1;e.gone=1;fx.gate(e,g)}}
   for(i=E.length-1;i>=0;i--)if(E[i].hp<=0)E.splice(i,1);
@@ -368,9 +383,9 @@ function Fight(run,plan,R,fx){
   run.time+=dt};
  return me}
 /* 이 라운드를 막으면 받는 망치 */
-function hamGain(run){var n=run.round;return C.hammer+(n%10===0?C.bossHam:0)+Math.floor(n/C.hamStep)+(bonus(run,'steel')>=3?1:0)}
+function hamGain(run){var n=run.round;return C.hammer+(n%10===0?C.bossHam:0)+Math.floor(n/C.hamStep)+(bonus(run,'steel')>=3&&n%C.s3.steel===0?1:0)}
 /* 라운드를 넘긴 뒤: 성문과 망치. 안 쓴 망치는 그대로 쌓임 */
-function endRound(run){var n=run.round,b=n%10===0,g0=run.gate;if(b){run.gate=Math.min(C.gate,run.gate+8)}if(bonus(run,'light')>=3)run.gate=Math.min(C.gate,run.gate+2);
+function endRound(run){var n=run.round,b=n%10===0,g0=run.gate;if(b){run.gate=Math.min(C.gate,run.gate+8)}if(bonus(run,'light')>=3)run.gate=Math.min(C.gate,run.gate+C.s3.light);
  var h=hamGain(run);run.ham+=h;run.soul+=2+(b?n:0);return{ham:h,gate:run.gate-g0,boss:b}}
 /* 망치 한 번. 실패하면 한 단계 내려감. 세 단계마다(+3, +6, +9 …)는 안전선이라 그 밑으로는 안 내려감.
    r: ok 올라감, hold 안전선이라 그대로, patch 카드가 막아 줌, down 내려감. nw 이 판에서 그 검이 처음 이른 단계 */
@@ -384,6 +399,35 @@ function swing(run,s,R){if(run.ham<=0)return null;run.ham--;run.hits++;var p=cha
 function undo(run,s,from){if(run.rev<=0)return false;run.rev--;s.lv=from;return true}
 function dealCards(run,R){var pool=['망치','지킴','힘','성문','날','손'],h=[];Object.keys(famCount(run.S)).forEach(function(f){pool.push('F'+f,'M'+f)});while(h.length<3){var c=pool[Math.floor(R()*pool.length)];if(h.indexOf(c)<0)h.push(c)}return h}
 function takeCard(run,c){var k=run.card;k.list.push(c);if(c==='망치')run.ham+=3;else if(c==='지킴')k.patch+=2;else if(c==='힘')k.ch+=.25;else if(c==='성문')run.gate=Math.min(C.gate,run.gate+6);else if(c==='날')k.dmg+=.12;else if(c==='손')k.spd+=.12;else if(c[0]==='F')k.fam[c.slice(1)]=(k.fam[c.slice(1)]||1)+.2;else k.mark[c.slice(1)]=(k.mark[c.slice(1)]||0)+1}
+
+/* ===== 2-전투력.js ===== */
+/* 전투력: 검 한 자루와 다섯 자루가 얼마나 센지 한 숫자로. 게임 밖에서만 씀 (싸움에는 영향 없음).
+   검 한 자루는 등급과 별로 정해짐. 같은 등급끼리는 2-싸움.js 의 fit 으로 비슷하게 맞춰 둠.
+   다섯 자루는 더한 값에 모으기 보너스를 곱함. 숫자는 모두 시험/전투력.js 로 잰 것이라, 싸움 숫자를 고치면 다시 잴 것.
+   PW 등급마다 (별 0), AWP 전설이 깨어난 횟수마다 (별이 주는 피해는 따로),
+   SETM 같은 계열 [두, 세, 네, 다섯 자루]일 때 곱하는 수. 다섯 자루의 힘이 고를 때의 값이고, 보너스는 거의 그 계열 검에만 드니
+     그 계열이 차지하는 힘의 몫만큼 커지거나 작아짐 (약한 검 셋을 모으면 조금만). 오색은 C.five 그대로.
+     보너스만이 아니라 판에서 고르는 계열 카드 덕까지 들어 있음 (카드 한 장이 여러 자루를 세게 하니까). 싸워 본 4,215가지의 라운드 차이에서 구함
+   NEAR 이만큼도 안 달라지면 '비슷', FEW 이만큼까지는 '조금' */
+var PW=[100,125,155,260],AWP=[1,1.15,1.3,1.45],NEAR=.03,FEW=.08;
+var SETM={fire:[1.14,1.37,1.5,1.53],ice:[1.13,1.27,1.38,1.38],bolt:[1.11,1.35,1.48,1.51],rock:[1.18,1.35,1.51,1.56],wind:[1.13,1.27,1.46,1.56],venom:[1.11,1.36,1.46,1.47],light:[1.15,1.35,1.45,1.46],star:[1.09,1.28,1.42,1.46],dark:[1.06,1.2,1.3,1.3],steel:[1.15,1.43,1.57,1.61]};
+function starMul(st){return 1+C.star*st+C.star5*Math.floor(st/5)}
+function power(n,st){var g=SW[n].g;st=st||0;return PW[g]*starMul(st)*(g===3?AWP[Math.min(3,Math.floor(st/5))]:1)}
+/* L 은 [[이름, 별], …]. flat 이면 모두 같은 힘으로 보고, 모은 꼴만 셈 */
+function setMul(L,flat){var c={},p={},t=0,m=1,k;L.forEach(function(x){var f=SW[x[0]].f,v=flat?1:power(x[0],x[1]);c[f]=(c[f]||0)+1;p[f]=(p[f]||0)+v;t+=v});k=Object.keys(c);if(k.length===5)return C.five;
+ k.forEach(function(f){if(c[f]>1)m*=1+(SETM[f][c[f]-2]-1)*(p[f]/t)/(c[f]/L.length)});return m}
+function setPower(L){return Math.round(L.reduce(function(a,x){return a+power(x[0],x[1])},0)*setMul(L))}
+/* 가진 검(이름: 별)으로 만들 수 있는 가장 센 다섯 자루. 같은 계열에서는 센 것부터 넣으면 되니, 계열마다 몇 자루씩 넣을지만 모두 해 봄 (많아야 2002가지) */
+function bestOf(own){var by={},all=Object.keys(own),best=null,bv=-1;if(all.length<6)return all.sort(function(a,b){return power(b,own[b])-power(a,own[a])});
+ all.forEach(function(n){var f=SW[n].f;(by[f]=by[f]||[]).push(n)});var F=Object.keys(by);F.forEach(function(f){by[f].sort(function(a,b){return power(b,own[b])-power(a,own[a])})});
+ (function rec(i,a){if(a.length===5||i===F.length){if(a.length<5)return;var v=setPower(a.map(function(n){return[n,own[n]]}));if(v>bv){bv=v;best=a}return}
+  for(var k=0;k<=by[F[i]].length&&a.length+k<=5;k++)rec(i+1,a.concat(by[F[i]].slice(0,k)))})(0,[]);
+ return best.sort(function(a,b){return power(b,own[b])-power(a,own[a])})}
+/* 묶음 S(이름들)에 n을 넣으면: a 지금 전투력, d 자리마다 달라지는 만큼, i 가장 좋은 자리(빈자리가 있으면 -1), v 그때 전투력 */
+function swapOf(S,n,own){var P=function(L){return setPower(L.map(function(x){return[x,own[x]||0]}))},a=P(S),r={a:a,d:[],i:-1,v:0};if(S.length<5){r.v=P(S.concat([n]));return r}
+ S.forEach(function(x,i){var L=S.slice();L[i]=n;var v=P(L);r.d.push(v-a);if(v>r.v){r.v=v;r.i=i}});return r}
+/* 2 더 셈, 1 조금 더 셈, 0 비슷, 음수는 덜 셈 */
+function side(d,a){var q=Math.abs(d)/a;return q<NEAR?0:(q<FEW?1:2)*(d>0?1:-1)}
 
 /* ===== 3-그림.js ===== */
 /* 그림을 불러와 합치고, 자주 쓰는 빛과 조각을 미리 그려 둠. 매 프레임에는 미리 그린 것만 얹어서 가볍게 */
@@ -1115,23 +1159,31 @@ function toast(s,y){var t=$('toast');if(t)t.parentNode.removeChild(t);t=document
 function pop(h){var p=$('pop');p.innerHTML='<div class="w fade">'+h+'</div>';p.style.display='block';paint(p)}
 function unpop(){$('pop').style.display='none';$('pop').innerHTML=''}
 function ui(h){$('ui').innerHTML=h;paint($('ui'))}
-/* 작은 그림: data-n 검 이름, data-s 별, data-l 강화, data-k 1 없는 검 / 2 테두리 없이 */
-function th(n,o){o=o||{};return'<canvas class="th" data-n="'+n+'" data-s="'+(o.s||0)+'" data-l="'+(o.l==null?'':o.l)+'" data-k="'+(o.k||0)+'" data-w="'+(o.w||70)+'" data-h="'+(o.h||104)+'"></canvas>'}
+/* 작은 그림: data-n 검 이름, data-s 별, data-l 강화, data-p 전투력, data-k 1 없는 검 / 2 테두리 없이 */
+function th(n,o){o=o||{};return'<canvas class="th" data-n="'+n+'" data-s="'+(o.s||0)+'" data-l="'+(o.l==null?'':o.l)+'" data-k="'+(o.k||0)+'" data-p="'+(o.p||0)+'" data-w="'+(o.w||70)+'" data-h="'+(o.h||104)+'"></canvas>'}
 function paint(el){var q=el.querySelectorAll('canvas.th');for(var i=0;i<q.length;i++)paintTh(q[i]);q=el.querySelectorAll('canvas.ci');for(i=0;i<q.length;i++)cardIcon(q[i])}
 function paintTh(c){var n=c.getAttribute('data-n'),w=+c.getAttribute('data-w'),h=+c.getAttribute('data-h'),k=+c.getAttribute('data-k'),l=c.getAttribute('data-l'),s=+c.getAttribute('data-s'),x=SW[n];c.width=w*2;c.height=h*2;var g=c.getContext('2d');g.scale(2,2);if(!x)return;var F=FAM[x.f],im=pic(n);
  if(k===2){drawSword(g,n,w/2,h/2,h*.9,w*.86);return}
  rr(g,0,0,w,h,7);g.fillStyle=lg(g,0,0,0,h,k?[0,'#1a1722',1,'#0d0b12']:[0,'#2e2740',.6,'#17141f',1,'#0f0d14']);g.fill();g.save();rr(g,0,0,w,h,7);g.clip();if(k===1){var q=k=Math.min(h*.82/im.height,w*.8/im.width),t=cv(im.width*q*2,im.height*q*2),u=t.getContext('2d');u.drawImage(im,0,0,t.width,t.height);u.globalCompositeOperation='source-in';u.fillStyle='#07060a';u.fillRect(0,0,t.width,t.height);g.shadowColor=rgba(F.c,.75);g.shadowBlur=9;g.drawImage(t,w/2-im.width*q/2,h/2-im.height*q/2,im.width*q,im.height*q);g.shadowBlur=0;g.restore();g.globalAlpha=.5;frame(g,w,h,x.g);g.globalAlpha=1;return}
  g.fillStyle=rg(g,w/2,h*.45,w*.9,[0,rgba(F.c,.42),1,rgba(F.c,0)]);g.fillRect(0,0,w,h);if(l!==''){g.globalCompositeOperation='lighter';aura(g,x.f,w/2,h*.5,h*.84,Math.min(3,Math.floor(l/3)),3.3,0);g.globalCompositeOperation='source-over'}drawSword(g,n,w/2,h*.5,h*.84,w*.84);g.restore();g.globalAlpha=1;frame(g,w,h,x.g);
- if(s){g.font='700 '+(w<60?9.5:11)+'px '+SANS;g.textAlign='left';stroked(g,'★'+s,5,w<60?13:16,3,s>10?'#cf96ff':s>5?'#ff8a6a':'#ffd76a')}}
-/* 검의 세기 어림과 알아서 고르기 */
-function starMul(st){return 1+C.star*st+C.star5*Math.floor(st/5)}
+ if(s){g.font='700 '+(w<60?9.5:11)+'px '+SANS;g.textAlign='left';stroked(g,'★'+s,5,w<60?13:16,3,s>10?'#cf96ff':s>5?'#ff8a6a':'#ffd76a')}
+ if(q=+c.getAttribute('data-p')){g.font='700 '+(w<60?11.5:13)+'px '+SANS;g.textAlign='center';stroked(g,''+q,w/2,h-(w<60?6.5:8),3.4,'#fff3d2')}}
 /* 별 줄: 다섯 개씩 세 묶음 (금빛, 붉은빛, 보랏빛). 왼쪽부터 하나씩 켜짐 */
 var STC=['#ffd76a','#ff8a6a','#cf96ff'],STG=[['#fff6d0','#ffcd56','#c47a1e'],['#ffe0d2','#ff7c58','#b02c1c'],['#f6e8ff','#c384ff','#6f30bd']];
 function n1(v){return v<99.95?v.toFixed(1):''+Math.round(v)}
 function starRow(n){var p='',i,a,r;for(i=0;i<10;i++){a=-1.5708+i*.62832;r=i%2?3.7:8.2;p+=(i?'L':'M')+(Math.cos(a)*r).toFixed(2)+' '+(Math.sin(a)*r).toFixed(2)}p+='Z';
  var h='<svg class="stars'+(n?' on':'')+'" width="276" height="20" viewBox="0 0 276 20"><defs>'+STG.map(function(c,k){return'<linearGradient id="sg'+k+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+c[0]+'"/><stop offset=".5" stop-color="'+c[1]+'"/><stop offset="1" stop-color="'+c[2]+'"/></linearGradient>'}).join('')+'</defs>';
  for(i=0;i<15;i++){var k=Math.floor(i/5),t='transform="translate('+(10+i*17+k*9)+' 10.5)"';h+='<path d="'+p+'" '+t+' fill="#1b1624" stroke="#5d5368"/>';if(i<n)h+='<path class="st" style="animation-delay:'+(i*45)+'ms" d="'+p+'" '+t+' fill="url(#sg'+k+')" stroke="'+STG[k][2]+'" stroke-width=".6"/>'}return h+'</svg>'}
-function bestFive(){var L=Object.keys(SAVE.own).sort(function(a,b){return C.budget[SW[b].g]*starMul(SAVE.own[b])-C.budget[SW[a].g]*starMul(SAVE.own[a])}).slice(0,11),best=null,bv=-1;function rec(i,a){if(a.length===5||i===L.length){if(a.length<Math.min(5,L.length))return;var c={},v=0;a.forEach(function(n){c[SW[n].f]=(c[SW[n].f]||0)+1;v+=C.budget[SW[n].g]*starMul(SAVE.own[n])});var k=Object.keys(c);if(k.length===5)v*=1.12;k.forEach(function(f){if(c[f]>=3)v*=1.15;else if(c[f]===2)v*=1.05});if(v>bv){bv=v;best=a.slice()}return}a.push(L[i]);rec(i+1,a);a.pop();if(L.length-i-1>=5-a.length)rec(i+1,a)}rec(0,[]);return best||[]}
+/* 전투력으로 견주기 (셈은 2-전투력.js) */
+function bestFive(){return bestOf(SAVE.own)}
+function myPower(S){return setPower(S.map(function(n){return[n,SAVE.own[n]||0]}))}
+function pwOf(n){return Math.round(power(n,SAVE.own[n]))}
+function dvHtml(d,a){var k=side(d,a);return'<i class="dv '+(k>0?'up':k<0?'dn':'eq')+'">'+(k>0?'▲'+comma(d):k<0?'▼'+comma(-d):'비슷')+'</i>'}
+/* 받침이 있으면 앞의 말, 없으면 뒤의 말 */
+function josa(n,x,y){return n+((n.charCodeAt(n.length-1)-44032)%28?x:y)}
+/* 넣으면 더 세지는 검인지 */
+function better(n){var S=curSet(),r;if(S.length<5||S.indexOf(n)>=0||SAVE.own[n]==null)return false;r=swapOf(S,n,SAVE.own);return side(r.v-r.a,r.a)>0}
+function pwToast(a){var b=myPower(curSet());toast(a===b?'전투력 '+comma(b):'전투력 '+comma(a)+' → '+comma(b)+' '+(b>a?'▲'+comma(b-a):'▼'+comma(a-b)))}
 function curSet(){return SAVE.sets[SAVE.cur]}
 
 /* ---------- 이어지는 퀘스트 ---------- */
@@ -1162,15 +1214,15 @@ function drawOne(k,got,free){var r=Math.random(),g=r<.52?0:r<.87?1:r<.98?2:3,n;i
  if(g===3){var end=SAVE.pity>=limit(),P=pool(3);n=SAVE.want&&(SAVE.must||end||Math.random()<.5)?SAVE.want:any(P);if(free&&got[n])n=any(P.filter(function(x){return!got[x]}));SAVE.must=SAVE.want&&n!==SAVE.want?1:0;SAVE.pity=0;SAVE.leg++}
  else do n=any(pool(g));while(free&&got[n]);got[n]=1;var o=SAVE.own,q={n:n,g:g};if(o[n]==null){o[n]=0;q.nw=1}else if(o[n]<15){o[n]++;q.st=o[n];count('star')}else{SAVE.soul+=50;q.bk=1}return q}
 function pull(n){var free=SAVE.free&&n===10;if(!free){if(SAVE.soul<n*100){toast('혼이 모자라요');SND.play('ui',1);return}SAVE.soul-=n*100}var got={},L=[];for(var i=0;i<n;i++)L.push(drawOne(i,got,free));if(free){SAVE.free=0;SAVE.sets[0]=bestFive()}else if(!curSet().length)SAVE.sets[SAVE.cur]=bestFive();store();DR={ph:'shake',t:0,L:L,i:0,free:free,d:1.15};SND.play('draw',1);ui('<button class="ib skip" data-a="skip">'+(n>1?'모두 보기':'넘기기')+'</button>')}
-SCN.pull={on:function(){SND.music(1);DR={ph:'idle',t:0,L:[],i:0};SCN.pull.idle()},
+SCN.pull={on:function(){SND.music(1);if(DR.back){DR.back=0;SCN.pull.sum();return}DR={ph:'idle',t:0,L:[],i:0};SCN.pull.idle()},
 idle:function(){DR.ph='idle';DR.t=0;var w=SAVE.want,left=limit()-SAVE.pity,h='<div class="top"><div class="l">'+soulHtml()+'</div></div><h2 class="np">검 뽑기<small>전설은 '+left+'번 안에 꼭 나와요</small></h2><div class="bot rise">';
  h+='<button class="want'+(w?'':' no')+'" data-a="want">'+(w?th(w,{k:2,w:36,h:54}):'')+'<b>'+(w||'노리는 전설 고르기')+'</b>'+(w?(SAVE.must?'다음 전설은 꼭 이 검이에요':'노리는 전설. 나오는 전설의 절반은 이 검'):'전설이 나올 때 이 검이 나올 확률이 커져요')+'<u>'+(w?'바꾸기':'고르기')+'</u></button><div class="two">';
  h+=SAVE.free?'<button class="btn" style="width:100%" data-a="pull" data-v="10">열 번 뽑기<small>처음 한 번 공짜</small></button>':'<button class="btn" data-a="pull" data-v="1"'+(SAVE.soul<100?' disabled':'')+'>한 번 뽑기<small>혼 100</small></button><button class="btn" data-a="pull" data-v="10"'+(SAVE.soul<1000?' disabled':'')+'>열 번 뽑기<small>혼 1,000</small></button>';
  ui(h+'</div><button class="lnk" data-a="odds">나올 확률 보기</button></div>'+nav('pull'))},
 next:function(){DR.i++;DR.t=0;if(DR.i>=DR.L.length){SCN.pull.sum();return}DR.ph='shake';DR.d=.5;var r=$('rv');if(r)r.parentNode.removeChild(r)},
-show:function(){var q=DR.L[DR.i],w=SW[q.n],F=FAM[w.f],d=document.createElement('div');d.id='rv';d.className='rv fade np';d.style.top=H*.655+'px';d.innerHTML='<em style="background:'+GC2[q.g]+'">'+GRADE[q.g]+'</em><b style="color:'+(q.g===3?'#ffe9a8':'#fff4e2')+';text-shadow:0 0 24px '+F.c+',0 3px 10px #000">'+q.n+'</b><span>'+F.n+' · '+(w.sh==='전설'?'전설 검':w.sh)+' · '+(q.nw?'새로운 검이에요':q.bk?'별이 다 차서 혼 50을 받았어요':'별이 올라 ★'+q.st)+'</span>';$('ui').appendChild(d);if(DR.L.length>1){var p=document.createElement('div');p.id='nxr';p.className='nxr np';p.textContent=(DR.i+1)+' / '+DR.L.length+' · 누르면 다음';var o=$('nxr');if(o)o.parentNode.removeChild(o);$('ui').appendChild(p)}},
+show:function(){var q=DR.L[DR.i],w=SW[q.n],F=FAM[w.f],d=document.createElement('div');d.id='rv';d.className='rv fade np';d.style.top=H*.655+'px';d.innerHTML='<em style="background:'+GC2[q.g]+'">'+GRADE[q.g]+'</em><b style="color:'+(q.g===3?'#ffe9a8':'#fff4e2')+';text-shadow:0 0 24px '+F.c+',0 3px 10px #000">'+q.n+'</b><span>'+F.n+' · '+(w.sh==='전설'?'전설 검':w.sh)+' · '+(q.nw?'새로운 검이에요':q.bk?'별이 다 차서 혼 50을 받았어요':'별이 올라 ★'+q.st)+'</span>'+(!DR.free&&better(q.n)?'<span class="dv up">▲ 지금 넣은 검보다 세요</span>':'');$('ui').appendChild(d);if(DR.L.length>1){var p=document.createElement('div');p.id='nxr';p.className='nxr np';p.textContent=(DR.i+1)+' / '+DR.L.length+' · 누르면 다음';var o=$('nxr');if(o)o.parentNode.removeChild(o);$('ui').appendChild(p)}},
 skip:function(){var L=DR.L,i=DR.i+(DR.ph==='show'?1:0);if(DR.ph!=='show'&&(L[i].g===3||L.length===1)){if(DR.ph==='shake')DR.t=Math.max(DR.t,DR.d);return}while(i<L.length&&L[i].g<3)i++;if(i<L.length){DR.i=i;DR.ph='shake';DR.t=0;DR.d=1;var r=$('rv');if(r)r.parentNode.removeChild(r);SND.play('draw',1)}else SCN.pull.sum()},
-sum:function(){DR.ph='sum';warmFight(curSet());if(DR.L.length===1){SCN.pull.idle();DR.keep=1;return}var h='<h2 class="np" style="top:'+(H<640?26:60)+'px">'+(DR.free?'첫 열 자루예요':'열 자루를 뽑았어요')+'<small>'+(DR.free?'가장 센 다섯 자루를 골라 넣어 뒀어요':'같은 검이 또 나오면 별이 올라요')+'</small></h2><div class="grid rise" style="position:absolute;left:11px;right:11px;top:'+(H<640?98:158)+'px">'+DR.L.map(function(q){return'<div class="c">'+th(q.n,{s:SAVE.own[q.n]})+(q.nw?'<i class="nw" style="font-style:normal">새 검</i>':'')+'<span>'+q.n+'</span></div>'}).join('')+'</div><div class="bot" style="bottom:26px">'+(DR.free?'<button class="btn" style="width:100%" data-a="start">싸우러 가기</button><button class="btn2" style="width:100%;margin-top:10px" data-a="nav" data-v="list">검 바꾸기</button>':'<div class="two"><button class="btn" data-a="pull" data-v="10"'+(SAVE.soul<1000?' disabled':'')+'>열 번 더<small>혼 1,000</small></button><button class="btn2" style="float:left;width:49%;margin-left:2%;height:58px" data-a="nav" data-v="pull">확인</button></div>')+'</div>';ui(h)},
+sum:function(){DR.ph='sum';warmFight(curSet());if(DR.L.length===1){SCN.pull.idle();DR.keep=1;return}var up={},any_=0,h;if(!DR.free)DR.L.forEach(function(q){if(better(q.n))up[q.n]=any_=1});h='<h2 class="np" style="top:'+(H<640?26:60)+'px">'+(DR.free?'첫 열 자루예요':'열 자루를 뽑았어요')+'<small>'+(DR.free?'가장 센 다섯 자루를 골라 넣어 뒀어요':any_?'<i class="dv up">▲</i> 지금 넣은 검보다 센 검이에요. 눌러 보세요':'같은 검이 또 나오면 별이 올라요')+'</small></h2><div class="grid rise" style="position:absolute;left:11px;right:11px;top:'+(H<640?98:158)+'px">'+DR.L.map(function(q){return'<button data-a="info" data-v="'+q.n+'">'+th(q.n,{s:q.nw?0:SAVE.own[q.n],p:pwOf(q.n)})+(q.nw?'<i class="nw" style="font-style:normal">새 검</i>':'')+(up[q.n]?'<i class="mk">▲</i>':'')+'<span>'+q.n+'</span></button>'}).join('')+'</div><div class="bot" style="bottom:26px">'+(DR.free?'<button class="btn" style="width:100%" data-a="start">싸우러 가기</button><button class="btn2" style="width:100%;margin-top:10px" data-a="nav" data-v="list">검 바꾸기</button>':'<div class="two"><button class="btn" data-a="pull" data-v="10"'+(SAVE.soul<1000?' disabled':'')+'>열 번 더<small>혼 1,000</small></button><button class="btn2" style="float:left;width:49%;margin-left:2%;height:58px" data-a="nav" data-v="pull">확인</button></div>')+'</div>';ui(h)},
 tap:function(){if(DR.ph==='show'&&DR.t>.25){if(DR.L.length===1)SCN.pull.sum();else SCN.pull.next()}else if(DR.ph==='shake')DR.t=Math.max(DR.t,DR.d)},
 step:function(dt){V.t+=dt;DR.t+=dt;stepFX(dt);var q=DR.L[DR.i],gy=H*(H<640?.53:.6);if(DR.ph==='shake'){if(DR.t<DR.d&&Math.random()<.5)pt(GL(GC2[q.g]),195+rnd(-60,60),gy+rnd(-6,10),{vx:rnd(-10,10),vy:-rnd(60,190),d:.6,s0:7,s1:1});if(DR.t>=DR.d){DR.ph='rise';DR.t=0;var c=GC2[q.g];SND.play('rev'+q.g,1);SND.play('big',q.g>1?1:.5);flash(q.g===3?.95:q.g===2?.5:.22,q.g===3?'#fff3c0':c);shake(q.g===3?16:q.g===2?9:4);sparks(195,gy,q.g===3?60:18+q.g*10,c,q.g===3?560:380,{a:-1.571,w:1.3,g:420,s:26});motes(195,gy,14+q.g*8,c,60,{im:TW(c),s:11,up:190,v:110,d:1.4});for(var i=0;i<6+q.g*4;i++)pt(ROCK(i%5),195+rnd(-50,50),gy,{vx:rnd(-190,190),vy:rnd(-430,-120),g:800,d:rnd(.6,1),s0:rnd(10,24),s1:8,r:rnd(0,6),vr:rnd(-8,8),add:0});
    if(q.g===3){setTint('#1a0c00',.6);for(i=0;i<5;i++)(function(i){var p=null,at=-1,x=195+(i-2)*78+rnd(-14,14);fx(.42,function(g,k,e){if(e.t-at>.06){p=jag(x+rnd(-60,60),-20,x,gy+rnd(-10,30),110,6);at=e.t}thunder(g,p,1.7,1-k*k)},{w:.08+i*.13,end:function(){shake(7);SND.play('strike',.7)}})})(i)}}}
@@ -1190,18 +1242,26 @@ function wantPop(){var h='<h3>노리는 전설</h3><p>전설이 나오면 절반
 function oddsPop(){var o=[52,35,11,2];pop('<h3>나올 확률</h3><table style="margin-top:12px"><tr><th>등급</th><th>자루 수</th><th>확률</th><th>한 자루마다</th></tr>'+[0,1,2,3].map(function(g){var n=pool(g).length;return'<tr><td style="color:'+GCOL[g]+'">'+GRADE[g]+'</td><td>'+n+'</td><td>'+o[g]+'%</td><td>'+(o[g]/n).toFixed(2)+'%</td></tr>'}).join('')+'</table><p style="text-align:left;margin-top:12px">첫 전설은 30번 안에, 그 뒤로는 40번 안에 하나씩 꼭 나와요. 노리는 전설을 정하면 전설이 나올 때 절반은 그 검이고, 마지막 번째에는 꼭 그 검이에요.</p><button class="btn2" data-a="unpop">닫기</button>')}
 
 /* ---------- 검 ---------- */
-function bonusHtml(S){var c={},h=[];S.forEach(function(n){var f=SW[n].f;c[f]=(c[f]||0)+1});var K=Object.keys(c);if(K.length===5)h.push('<b>오색</b> 다섯 자루 모두 피해 +12%');K.sort(function(a,b){return c[b]-c[a]}).forEach(function(f){if(c[f]>=2)h.push('<b style="color:'+FAM[f].c+'">'+FAM[f].n+' '+c[f]+'자루</b> '+FAM[f].b2+(c[f]>=3?', '+FAM[f].b3:''))});return h.length?h.join('<br>'):S.length<5?'검을 눌러 다섯 자루를 채워요':'같은 계열을 두세 자루 모으거나, 모두 다르게 넣으면 보너스가 있어요'}
-SCN.list={on:function(){SND.music(1);warmFight(curSet());SCN.list.draw1()},draw1:function(){var S=curSet(),h='<div class="sc" id="lsc"><div class="tabs">'+[0,1,2].map(function(i){return'<button data-a="tab" data-v="'+i+'" class="'+(i===SAVE.cur?'on':'')+'">묶음 '+(i+1)+'</button>'}).join('')+'</div><h2>싸울 검</h2><div class="five grid">';
- for(var i=0;i<5;i++)h+=S[i]?'<button data-a="info" data-v="'+S[i]+'">'+th(S[i],{s:SAVE.own[S[i]]})+'<span>'+S[i]+'</span></button>':'<div class="c"><div class="empty">+</div><span></span></div>';
- h+='</div><p class="bon">'+bonusHtml(S)+'</p><button class="btn2" style="width:100%;height:40px;line-height:38px;font-size:16px" data-a="auto">알아서 고르기</button>';
- DATA.forEach(function(D){var L=D[3].filter(function(x){return IM['검-'+x[0]]});if(!L.length)return;var F=FAM[D[0]];h+='<div class="fam"><b style="color:'+F.c+'">'+F.n+'</b>'+F.hit+'</div><div class="grid six">'+L.map(function(x){var n=x[0],o=SAVE.own[n];return'<button data-a="info" data-v="'+n+'"'+(S.indexOf(n)>=0?' style="opacity:.55"':'')+'>'+th(n,{w:56,h:84,k:o==null?1:0,s:o||0})+'</button>'}).join('')+'</div>'});
+function bonusHtml(S){var c={},h=[];S.forEach(function(n){var f=SW[n].f;c[f]=(c[f]||0)+1});var K=Object.keys(c);if(K.length===5)h.push('<b>오색</b> 다섯 자루 모두 피해 +12%');K.sort(function(a,b){return c[b]-c[a]}).forEach(function(f){if(c[f]>=2)h.push('<b style="color:'+FAM[f].c+'">'+FAM[f].n+' '+c[f]+'자루</b> '+FAM[f].b2+(c[f]>=3?', '+FAM[f].b3:''))});if(h.length&&K.length<5)h.push('모은 덕분에 전투력 <b>+'+Math.round(setMul(S.map(function(n){return[n,SAVE.own[n]||0]}))*100-100)+'%</b>');return h.length?h.join('<br>'):S.length<5?'검을 눌러 다섯 자루를 채워요':'같은 계열을 두세 자루 모으거나, 모두 다르게 넣으면 보너스가 있어요'}
+SCN.list={on:function(){DR.back=0;SND.music(1);warmFight(curSet());SCN.list.draw1()},draw1:function(){var S=curSet(),up={},un=0,h;Object.keys(SAVE.own).forEach(function(n){if(better(n)){up[n]=1;un++}});h='<div class="sc" id="lsc"><div class="tabs">'+[0,1,2].map(function(i){return'<button data-a="tab" data-v="'+i+'" class="'+(i===SAVE.cur?'on':'')+'">묶음 '+(i+1)+'</button>'}).join('')+'</div><h2>싸울 검</h2><div class="five grid">';
+ for(var i=0;i<5;i++)h+=S[i]?'<button data-a="info" data-v="'+S[i]+'">'+th(S[i],{s:SAVE.own[S[i]],p:pwOf(S[i])})+'<span>'+S[i]+'</span></button>':'<div class="c"><div class="empty">+</div><span></span></div>';
+ h+='</div><div class="pw"><button class="btn2" data-a="auto">알아서 고르기</button>전투력 <b>'+comma(myPower(S))+'</b></div><p class="bon">'+bonusHtml(S)+(un?'<br><i class="dv up">▲</i> 넣으면 더 세지는 검이 '+un+'자루 있어요':'')+'</p>';
+ DATA.forEach(function(D){var L=D[3].filter(function(x){return IM['검-'+x[0]]});if(!L.length)return;var F=FAM[D[0]];h+='<div class="fam"><b style="color:'+F.c+'">'+F.n+'</b>'+F.hit+'</div><div class="grid six">'+L.map(function(x){var n=x[0],o=SAVE.own[n];return'<button data-a="info" data-v="'+n+'"'+(S.indexOf(n)>=0?' style="opacity:.55"':'')+'>'+th(n,{w:56,h:84,k:o==null?1:0,s:o||0,p:o==null?0:pwOf(n)})+(up[n]?'<i class="mk">▲</i>':'')+'</button>'}).join('')+'</div>'});
  h+='</div>'+nav('list');ui(h);if(SCN.list.y)$('lsc').scrollTop=SCN.list.y},off:0,step:function(dt){V.t+=dt},draw:function(g){backdrop(g);ambient(g,RT,PLACE[PLC].c,80,H-60,PLACE[PLC].f)}};
-var INFO='',AWT=['필살기','보통 공격','힘이 차는 빠르기'],AW={fire:['해넘이가 끝날 때 해가 터져요','불기둥이 두 줄에 솟아요'],ice:['언 적은 피해를 20% 더 받아요','세 번째 눈마다 우박이 쏟아져요'],bolt:['쓰러뜨린 적마다 힘이 3% 돌아와요','벼락이 앞의 적 둘에게 떨어져요'],rock:['6초 동안 세 배로 빨리 내리쳐요','더 두껍게 내리쳐요'],wind:['밀려난 적이 칼바람에 베여요','칼바람이 옆줄까지 번져요'],venom:['터진 자리마다 독 웅덩이가 남아요','앞의 적 셋을 쳐요'],light:['가장 튼튼한 적 다섯에게 빛기둥이 떨어져요','빛이 여덟 갈래로 뻗어요'],star:['쓰러뜨린 적마다 별똥별이 4개 더 떨어져요','별똥별이 두 개씩 떨어져요'],dark:['쓰러진 그림자 기사가 한 번 더 일어나요','우리 편이 온전한 체력으로, 8명까지'],steel:['둘레 한 칸도 함께 쳐요','칼날이 두 배로 늘어요']};
-SCN.info={on:function(){var n=INFO,w=SW[n],F=FAM[w.f],o=SAVE.own[n],S=curSet(),in_=S.indexOf(n)>=0,G=w.sh==='전설',q=G?LEGN[w.f]:SHN[w.sh],b0=mkSword(n,0).b,A=n1(b0),b=n1(b0*starMul(o||0)),nx=o==null||o>14?'':n1(b0*starMul(o+1)),h='<button class="ib" style="position:absolute;left:14px;top:14px" data-a="nav" data-v="list">뒤로</button><div class="sh rise"><h2>'+n+'<em style="color:'+GCOL[w.g]+'">'+GRADE[w.g]+'</em></h2><div class="tg"><span style="color:'+F.c+'">'+F.n+'</span> · '+(G?'전설 검':w.sh)+(o==null?' · 아직 없는 검':'')+'</div>'+(o==null?'':'<div class="str">'+starRow(o)+'<b style="color:'+(o?STC[Math.min(2,Math.floor((o-1)/5))]:'#8f8494')+'">별 '+o+'개</b><p>'+(o>14?'별을 모두 모았어요':(o?'':'같은 검을 또 뽑으면 별이 올라요. ')+'별 '+(o+1)+'개가 되면 피해 '+nx)+'</p></div>')+'<dl>';
- h+='<dt>공격</dt><dd>'+(G?LEGD[w.f][0]:SHAPE[w.sh])+'<br>한 번에 피해 <b>'+b+'</b>'+(o?' <span class="up" style="color:'+STC[Math.min(2,Math.floor((o-1)/5))]+'">(별 덕분에 +'+n1(b-A)+')</span>':'')+', <span class="nb">1초에 <b>'+q[0]+'</b>번</span></dd><dt>'+F.n+'</dt><dd>'+F.hit+'</dd><dt>필살기</dt><dd><b>'+(G?LEGD[w.f][1]:ULN[n])+'</b> '+(G?LEGD[w.f][2]:ULS[w.sh]+'. '+ULF[w.f])+'</dd>';if(G)h+='<dt>깨어나기</dt><dd>'+[0,1,2].map(function(i){return'<span style="'+((o||0)>=5*(i+1)?'color:#ffe2a4':'opacity:.6')+'">★'+5*(i+1)+' '+(i<2?AW[w.f][i]:'필살기 힘이 1.4배 빨리 차요')+'</span>'}).join('<br>')+'</dd>';else h+='<dt>모으면</dt><dd>2자루: '+F.b2+'<br>3자루: '+F.b3+'</dd>';
- h+='</dl><div class="bt">'+(o==null?'<button class="btn2" data-a="nav" data-v="list" style="width:100%">닫기</button>':in_?'<button class="btn2" data-a="out">빼기</button><button class="btn" data-a="nav" data-v="list">확인</button>':'<button class="btn2" data-a="nav" data-v="list">닫기</button><button class="btn" data-a="in">넣기</button>')+'</div></div>';ui(h);var sh=$('ui').querySelector('.sh');SCN.info.h=H-sh.offsetHeight},
+var INFO='',INFOB='list',AWT=['필살기','보통 공격','힘이 차는 빠르기'],AW={fire:['해넘이가 끝날 때 해가 터져요','불기둥이 두 줄에 솟아요'],ice:['언 적은 '+C.aw.iceT+'초 동안 피해를 '+Math.round(C.aw.a.ice*100-100)+'% 더 받아요','세 번째 눈마다 우박이 쏟아져요'],bolt:['쓰러뜨린 적마다 힘이 '+C.aw.a.bolt*100+'% 돌아와요','벼락이 앞의 적 둘에게 떨어져요'],rock:['필살기 뒤 '+C.aw.a.rock+'초 동안 세 배로 빨리 내리쳐요','더 두껍게 내리쳐요'],wind:['구름 걷기의 칼바람이 훨씬 세져요 (피해 ×'+(C.lk.wind+C.aw.a.wind)+')','칼바람이 옆줄까지 번져요'],venom:['터진 자리마다 독 웅덩이가 남아요','앞의 적 셋을 쳐요'],light:['가장 튼튼한 적 다섯에게 빛기둥이 떨어져요','빛이 여덟 갈래로 뻗어요'],star:['쓰러뜨린 적마다 별똥별이 '+C.aw.a.star+'개 더 떨어져요','별똥별이 두 개씩 떨어져요'],dark:['쓰러진 기사가 절반 힘으로 한 번 더 일어나요','우리 편이 온전한 체력으로, 8명까지'],steel:['둘레 한 칸도 함께 쳐요','칼날이 두 배로 늘어요']};
+SCN.info={on:function(){var n=INFO,w=SW[n],F=FAM[w.f],o=SAVE.own[n],S=curSet(),in_=S.indexOf(n)>=0,G=w.sh==='전설',q=G?LEGN[w.f]:SHN[w.sh],hn=HITS[G?w.f:w.sh],bs=function(k){return n1(mkSword(n,k).b*starMul(k))},A=bs(0),b=bs(o||0),nx=o==null||o>14?'':bs(o+1),h='<button class="ib" style="position:absolute;left:14px;top:14px" data-a="nav" data-v="'+INFOB+'">뒤로</button><div class="sh rise"><div class="pwr">전투력<b>'+Math.round(power(n,o||0))+'</b></div><h2>'+n+'<em style="color:'+GCOL[w.g]+'">'+GRADE[w.g]+'</em></h2><div class="tg"><span style="color:'+F.c+'">'+F.n+'</span> · '+(G?'전설 검':w.sh)+(o==null?' · 아직 없는 검':'')+'</div>'+(o==null?'':'<div class="str">'+starRow(o)+'<b style="color:'+(o?STC[Math.min(2,Math.floor((o-1)/5))]:'#8f8494')+'">별 '+o+'개</b><p>'+(o>14?'별을 모두 모았어요':(o?'':'또 뽑으면 별이 올라요. ')+'별 '+(o+1)+'개'+(o?'가 되':'')+'면 피해 '+nx+', 전투력 '+Math.round(power(n,(o||0)+1)))+'</p></div>')+'<dl>';
+ h+='<dt>공격</dt><dd>'+(G?LEGD[w.f][0]:SHAPE[w.sh])+'<br>한 번에 피해 <b>'+b+'</b>'+(o?' <span class="up" style="color:'+STC[Math.min(2,Math.floor((o-1)/5))]+'">(별 덕분에 +'+n1(b-A)+')</span>':'')+', <span class="nb">1초에 <b>'+q[0]+'</b>번</span>'+(hn?', <span class="nb"><b>'+hn+'</b>마리쯤 함께 맞아요</span>':'')+'</dd><dt>'+F.n+'</dt><dd>'+F.hit+'</dd><dt>필살기</dt><dd><b>'+(G?LEGD[w.f][1]:ULN[n])+'</b> '+(G?LEGD[w.f][2]:ULS[w.sh]+'. '+ULF[w.f])+'</dd>';if(G)h+='<dt>깨어나기</dt><dd>'+[0,1,2].map(function(i){return'<span style="'+((o||0)>=5*(i+1)?'color:#ffe2a4':'opacity:.6')+'">★'+5*(i+1)+' '+(i<2?AW[w.f][i]:'필살기 힘이 1.4배 빨리 차요')+'</span>'}).join('<br>')+'</dd>';else h+='<dt>모으면</dt><dd>2자루: '+F.b2+'<br>3자루: '+F.b3+'</dd>';
+ h+='</dl>'+cmpHtml(n)+'<div class="bt">'+(o==null?'<button class="btn2" data-a="nav" data-v="'+INFOB+'" style="width:100%">닫기</button>':in_?'<button class="btn2" data-a="out">빼기</button><button class="btn" data-a="nav" data-v="'+INFOB+'">확인</button>':'<button class="btn2" data-a="nav" data-v="'+INFOB+'">닫기</button><button class="btn" data-a="in">넣기</button>')+'</div></div>';ui(h);var sh=$('ui').querySelector('.sh');SCN.info.h=H-sh.offsetHeight},
 step:function(dt){V.t+=dt;stepFX(dt)},draw:function(g){var a=SCN.info.h||H*.5,y=a*.53,h=Math.min(360,a*.84),has=SAVE.own[INFO]!=null,f=SW[INFO].f;backdrop(g);dim(g,.7,.8);g.globalCompositeOperation='lighter';sprite(g,RAYS(FAM[f].c),195,y,h*1.7,h*1.7,RT*.09,.4);g.globalCompositeOperation='source-over';if(has)showSword(g,INFO,195,y+Math.sin(RT*1.5)*4,h,0,RT,{st:SW[INFO].g===3?3:SW[INFO].g===2?2:1,mw:300});else{var im=silh(INFO),w=h*im.width/im.height;g.globalCompositeOperation='lighter';dot(g,195,y,h*.55,FAM[f].c,.5);g.globalCompositeOperation='source-over';g.globalAlpha=1;g.drawImage(im,195-w/2,y-h/2,w,h)}ambient(g,RT,FAM[f].c,60,a)}};
-function putIn(n){var S=curSet();if(S.length<5){S.push(n);store();count('set');SND.play('pick',1);go('list');return}pop('<h3>어느 검과 바꿀까요?</h3><p></p><div class="grid">'+S.map(function(x,i){return'<button data-a="swap" data-v="'+i+'">'+th(x,{s:SAVE.own[x]})+'<span>'+x+'</span></button>'}).join('')+'</div><button class="btn2" data-a="unpop">그만두기</button>')}
+/* 바꾸면 모은 꼴이 좋아지는지: '불 3자루가 돼서 ' */
+function whyHtml(S,n,i){var U=S.slice(),f=SW[n].f,k={},c=function(L){return L.filter(function(x){return SW[x].f===f}).length},M=function(L){return setMul(L.map(function(x){return[x,0]}),1)};if(i<0)U.push(n);else U[i]=n;if(M(U)<M(S)*1.005)return'';if(c(U)>1&&c(U)>c(S))return FAM[f].n+' '+c(U)+'자루가 돼서 ';U.forEach(function(x){k[SW[x].f]=1});return Object.keys(k).length===5?'다섯 계열이 모두 달라져서 ':''}
+/* 지금 다섯 자루와 견주기: 가장 좋은 자리에 넣었을 때 전투력이 어떻게 되는지 한 줄로 */
+function cmpHtml(n){var S=curSet(),no=SAVE.own[n]==null,r,d,k,x,s,w;if(S.indexOf(n)>=0||(no&&S.length<5))return'';r=swapOf(S,n,SAVE.own);d=r.v-r.a;k=side(d,r.a);x=S[r.i];
+ /* 까닭이 있으면 길어지니 거기서 줄을 나눔 */ w=k>0||S.length<5?whyHtml(S,n,S.length<5?-1:r.i):'';if(w)w='<br>'+w;
+ s=S.length<5?'빈자리에 넣으면 '+w+'더 세져요':k>0?(no?'뽑아서 ':'')+josa(x,'과','와')+' 바꾸면 '+w+(k<2?'조금 ':'')+'더 세져요':k?(no?'뽑아도 ':'')+'지금 넣은 다섯 자루가 '+(k>-2?'조금 ':'')+'더 세요':josa(x,'과','와')+' 바꿔도 거의 같아요';
+ return'<div class="cmp'+(k>0?' up':'')+'">'+dvHtml(d,r.a)+s+'<small>'+(k<0?'바꾸면 ':'')+'다섯 자루 전투력 '+comma(r.a)+' → '+comma(r.v)+'</small></div>'}
+function putIn(n){var S=curSet(),a=myPower(S),r;if(S.length<5){S.push(n);store();count('set');SND.play('pick',1);go(INFOB);pwToast(a);return}r=swapOf(S,n,SAVE.own);
+ pop('<h3>어느 검과 바꿀까요?</h3><p>숫자는 다섯 자루 전투력이 달라지는 만큼이에요</p><div class="grid">'+S.map(function(x,i){return'<button data-a="swap" data-v="'+i+'"'+(i===r.i&&side(r.v-r.a,r.a)>0?' class="on"':'')+'>'+th(x,{s:SAVE.own[x]})+dvHtml(r.d[i],r.a)+'<span>'+x+'</span></button>'}).join('')+'</div><button class="btn2" data-a="unpop">그만두기</button>')}
 
 /* ---------- 결과 ---------- */
 var RES=null;
@@ -1287,7 +1347,7 @@ var ACT={
 nav:function(v){unpop();if(SC==='list'&&$('lsc'))SCN.list.y=$('lsc').scrollTop;go(v)},set:setPop,unpop:unpop,start:function(){unpop();if(SAVE.run){resume();return}startRun(1)},resume:resume,quit:function(){pop('<h3>이 판을 끝낼까요?</h3><p>여기까지의 기록과 혼을 받아요.</p><button class="btn" data-a="quitgo">끝내기</button><button class="btn2" data-a="unpop">그만두기</button>')},quitgo:function(){unpop();RUN=JSON.parse(SAVE.run);finish(1)},
 quitask:function(){pop('<h3>여기서 끝낼까요?</h3><p>지금까지의 기록과 혼을 받아요.</p><button class="btn" data-a="quitnow">끝내기</button><button class="btn2" data-a="unpause">계속 싸우기</button>')},quitnow:function(){unpop();PAUSE=false;PH='end';RUN.ph='fight';finish(1)},
 quest:function(){if(takeQuest())SCN.home.draw1()},pull:function(v){pull(+v)},skip:function(){SCN.pull.skip()},want:wantPop,wantset:function(v){SAVE.want=v;SAVE.must=0;store();unpop();SND.play('pick',1);SCN.pull.idle()},odds:oddsPop,
-tab:function(v){SAVE.cur=+v;store();SCN.list.y=0;SCN.list.draw1()},info:function(v){SCN.list.y=$('lsc').scrollTop;INFO=v;go('info')},auto:function(){SCN.list.y=$('lsc').scrollTop;SAVE.sets[SAVE.cur]=bestFive();store();count('set');SND.play('pick',1);SCN.list.draw1()},'in':function(){putIn(INFO)},out:function(){SAVE.sets[SAVE.cur]=curSet().filter(function(n){return n!==INFO});store();go('list')},swap:function(v){curSet()[+v]=INFO;store();unpop();SND.play('pick',1);go('list')},
+tab:function(v){SAVE.cur=+v;store();SCN.list.y=0;SCN.list.draw1()},info:function(v){if($('lsc'))SCN.list.y=$('lsc').scrollTop;INFOB=SC==='pull'?'pull':'list';if(SC==='pull')DR.back=1;INFO=v;go('info')},auto:function(){var a=myPower(curSet()),b=bestFive();SCN.list.y=$('lsc').scrollTop;SND.play('pick',1);if(curSet().length===b.length&&myPower(b)<=a){toast('이미 가장 센 다섯 자루예요');return}SAVE.sets[SAVE.cur]=b;store();count('set');SCN.list.draw1();pwToast(a)},'in':function(){putIn(INFO)},out:function(){SAVE.sets[SAVE.cur]=curSet().filter(function(n){return n!==INFO});store();go('list')},swap:function(v){var a=myPower(curSet());curSet()[+v]=INFO;store();unpop();SND.play('pick',1);go(INFOB);pwToast(a)},
 autou:autoFlip,swx:swiHide,spd:function(){OPT.spd=OPT.spd===1?2:1;$('spd').textContent=OPT.spd+'배';store()},pause:function(){if(PH==='go')pausePop()},unpause:function(){PAUSE=false;unpop()},opt:function(v){OPT[v]=OPT[v]?0:1;store();SND.set();if(SC==='fight')pausePop();else setPop()},
 pick:function(v,el){SCN.card.pick(v,el)},
 cheat:function(v){if(v==='soul'){SAVE.soul+=10000;store();unpop();go(SC);toast('혼 10,000을 받았어요')}else if(v==='all'){SWL.forEach(function(s){if(IM['검-'+s.n]&&SAVE.own[s.n]==null)SAVE.own[s.n]=0});SAVE.free=0;if(curSet().length<5)SAVE.sets[SAVE.cur]=bestFive();store();unpop();go('list');toast('그려 둔 검을 모두 받았어요')}
